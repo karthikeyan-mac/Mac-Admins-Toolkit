@@ -25,6 +25,18 @@ With none set (default), the PIN stays in Jamf only, in the command history of t
 
 **Jamf may clear command history after its log flush**, so the PIN can disappear from Jamf. Use Slack, Teams or the extension attribute to keep it. See [PIN extension attribute](#pin-extension-attribute).
 
+## Screenshots
+
+| Enter the serial number | Check the Mac and confirm | Result |
+|:--:|:--:|:--:|
+| ![Serial number window](screenshots/Lock1.png) | ![Confirm window](screenshots/Lock2.png) | ![Done window](screenshots/Success.png) |
+
+| Slack message | Microsoft Teams message |
+|:--:|:--:|
+| ![Slack message](screenshots/Slack.png) | ![Teams card](screenshots/Teams.png) |
+
+The messages show a PIN because `SCRIPT_SLACK_INCLUDE_PIN` and `SCRIPT_TEAMS_INCLUDE_PIN` were `yes`. Both default to `no`.
+
 ## Quick start
 
 1. In Jamf Pro, create an API role with the privileges in [Requirements](#requirements) and an API client that uses it.
